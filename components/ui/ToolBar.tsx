@@ -1,0 +1,34 @@
+"use client"
+
+import { Button } from "@/components/ui/button"
+import { MoonIcon, SunIcon } from "lucide-react"
+import { useState } from "react"
+import Link from 'next/link'
+import Image from 'next/image'
+
+
+export default function ToolBar() {
+    const [mode, setMode] = useState('light')
+
+
+    return (
+        <div className="px-24 py-4 flex justify-between border-b border-b-gray-100">
+            <Link href="/" className="flex items-center gap-2 font-semibold text-lg">
+                <Image src="/logo.svg" alt="" width={26} height={26} />
+                Selio
+            </Link>
+            <div className="flex gap-8">
+                <ul className="flex items-center gap-8 text-sm text-gray-600">
+                    <li><Link href="/">Tools</Link></li>
+                    <li><Link href="/">Document Security</Link></li>
+                    <li><Link href="/">How it Works</Link></li>
+                    <li><Link href="/">About</Link></li>
+                </ul>
+                <Button size="icon-xs" aria-label="Submit" variant="outline">
+                    {mode === 'light' ? <SunIcon/> : <MoonIcon/>}
+                </Button>
+                
+            </div>
+        </div>
+    )
+}
