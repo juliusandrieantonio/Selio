@@ -1,8 +1,10 @@
-import { Button } from "@/components/ui/button";
+import Link from "next/link";
+import { buttonVariants } from "@/components/ui/button";
+import { COFFEE_URL } from "@/lib/links";
 
 export default function SupportMe() {
   return (
-    <section className="flex items-start gap-32 px-32 py-12 mt-4 border-b">
+    <section className="flex items-start gap-32 px-32 py-12 mt-4">
       <div className="flex flex-1 flex-col gap-2">
         <h2 className="text-xl font-bold text-foreground">
           Free for everyday use
@@ -13,9 +15,14 @@ export default function SupportMe() {
         </p>
       </div>
       <div className="flex flex-col gap-1">
-        <Button variant="outline" size="lg" className="cursor-pointer">
+        <Link
+          href={COFFEE_URL}
+          target="_blank"
+          rel="noopener noreferrer"
+          className={buttonVariants({ variant: "outline", size: "lg" })}
+        >
           Buy me a Coffee
-        </Button>
+        </Link>
       </div>
     </section>
   );

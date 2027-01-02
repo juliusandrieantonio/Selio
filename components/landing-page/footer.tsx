@@ -1,6 +1,6 @@
 export default function Footer() {
   return (
-    <section className="flex items-start justify-between gap-32 px-32 py-4 mt-4">
+    <section className="flex items-start justify-between gap-32 px-32 py-4 mt-4 border-t">
       <p className="text-xs text-muted-foreground">
         Files are processed locally whenever supported. No account is required
         for basic tools.
