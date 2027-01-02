@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { Fragment } from "react";
 
-export default function AboutPage() {
+export default function About() {
   const processes = [
     {
       title: "Processed locally",
@@ -33,7 +33,7 @@ export default function AboutPage() {
           The tools run inside your browser, on your own computer or phone.
         </p>
         <p className="text-brand text-sm font-bold">
-          <Link href="/">See how it works</Link>
+          <Link href="/how-it-works">How It Works</Link>
         </p>
       </div>
       <div className="flex flex-col flex-3 gap-1">

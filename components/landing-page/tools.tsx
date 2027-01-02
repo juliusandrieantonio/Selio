@@ -2,7 +2,7 @@ import Link from "next/link";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Fingerprint, LockKeyhole, Merge, Stamp } from "lucide-react";
 
-export default function ToolsPage() {
+export default function Tools() {
   const tools = [
     {
       id: 1,
@@ -43,7 +43,10 @@ export default function ToolsPage() {
         {tools.map((tool) => {
           const Icon = tool.icon;
           return (
-            <Card key={tool.id} className="flex-1">
+            <Card
+              key={tool.id}
+              className="flex-1 cursor-pointer transition-shadow duration-150 ease-in-out hover:ring-brand"
+            >
               <CardHeader className="gap-2">
                 <Icon className="size-6 text-brand" />
                 <CardTitle>{tool.name}</CardTitle>

@@ -19,10 +19,10 @@ export default function ToolBar() {
             </Link>
             <div className="flex gap-8">
                 <ul className="flex items-center gap-8 text-sm text-gray-600">
-                    <li><Link href="/">Tools</Link></li>
-                    <li><Link href="/">Document Security</Link></li>
-                    <li><Link href="/">How it Works</Link></li>
-                    <li><Link href="/">About</Link></li>
+                    <li><Link href="/tools">Tools</Link></li>
+                    <li><Link href="/document-security">Document Security</Link></li>
+                    <li><Link href="/how-it-works">How it Works</Link></li>
+                    <li><Link href="/about">About</Link></li>
                 </ul>
                 <Button size="icon-xs" aria-label="Submit" variant="outline">
                     {mode === 'light' ? <SunIcon/> : <MoonIcon/>}

@@ -1,4 +1,4 @@
-export default function FooterPage() {
+export default function Footer() {
   return (
     <section className="flex items-start justify-between gap-32 px-32 py-4 mt-4">
       <p className="text-xs text-muted-foreground">
@@ -6,9 +6,8 @@ export default function FooterPage() {
         for basic tools.
       </p>
       <div className="flex items-start gap-8">
-        <p className="text-xs text-muted-foreground">© 2027 Selio</p>
         <p className="text-xs text-muted-foreground">
-          made with 🫶 by{" "}
+          © 2027 Selio made with 🫶 by{" "}
           <a
             href="https://github.com/juliusandrieantonio"
             target="_blank"

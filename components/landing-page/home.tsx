@@ -1,5 +1,6 @@
 import { Button } from "@/components/ui/button";
 import { Upload } from "lucide-react";
+import Link from "next/link";
 
 export default function HomePage() {
   return (
@@ -14,11 +15,15 @@ export default function HomePage() {
           device.
         </p>
         <div className="flex gap-4">
-          <Button variant="default" className="bg-foreground" size="lg">
-            Explore PDF Tools
+          <Button
+            variant="default"
+            className="bg-foreground cursor-pointer"
+            size="lg"
+          >
+            <Link href="/tools">Explore PDF Tools</Link>
           </Button>
-          <Button variant="outline" size="lg">
-            How It Works
+          <Button variant="outline" size="lg" className="cursor-pointer">
+            <Link href="/how-it-works">How It Works</Link>
           </Button>
         </div>
       </div>
@@ -31,7 +36,11 @@ export default function HomePage() {
           <span className="text-muted-foreground text-center">
             or pick one from your device
           </span>
-          <Button variant="outline" size="lg" className="w-full mt-4">
+          <Button
+            variant="outline"
+            size="lg"
+            className="w-full mt-4 cursor-pointer"
+          >
             Choose File
           </Button>
           <span className="text-sm text-muted-foreground text-center mt-2">
