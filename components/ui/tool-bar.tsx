@@ -10,6 +10,11 @@ import Image from 'next/image'
 export default function ToolBar() {
     const [mode, setMode] = useState('light')
 
+    function handleModeChange() {
+        setMode(mode === 'light' ? 'dark' : 'light');
+        document.documentElement.classList.toggle("dark", mode === 'light');
+        localStorage.setItem("theme", mode ? "dark" : "light");
+    }
 
     return (
         <div className="px-24 py-4 flex justify-between border-b border-b-gray-100">
@@ -24,8 +29,8 @@ export default function ToolBar() {
                     <li><Link href="/how-it-works">How it Works</Link></li>
                     <li><Link href="/about">About</Link></li>
                 </ul>
-                <Button size="icon-xs" aria-label="Submit" variant="outline">
-                    {mode === 'light' ? <SunIcon/> : <MoonIcon/>}
+                <Button size="icon-xs" aria-label="Submit" variant="outline" className="cursor-pointer" onClick={handleModeChange}>
+                    {mode !== 'light' ? <SunIcon/> : <MoonIcon/>}
                 </Button>
                 
             </div>

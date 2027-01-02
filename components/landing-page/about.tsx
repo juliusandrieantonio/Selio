@@ -24,7 +24,7 @@ export default function About() {
   ];
 
   return (
-    <section className="flex min-h-100 items-start gap-32 px-32 py-12 mt-4 border bg-gray-100">
+    <section className="flex min-h-100 items-start gap-32 px-32 py-12 mt-4 border bg-secondary">
       <div className="flex flex-2 flex-col gap-4">
         <h2 className="text-3xl font-bold text-foreground">
           Your file never has to leave this tab
